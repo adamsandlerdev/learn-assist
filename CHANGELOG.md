@@ -4,3 +4,4 @@
 - feat: integrate Tavily search and web scraper tools
 - feat: implement judge agent for source quality scoring
 - feat: add analyst agent to synthesize lessons from evidence
+- feat: scaffold React frontend with Vite and Tailwind
