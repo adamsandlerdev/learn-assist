@@ -9,3 +9,4 @@
 - feat: build topic catalog with category grid and search
 - fix: handle empty search results gracefully in manager agent
 - fix: clean up SSE connection on component unmount
+- feat: add topic difficulty levels and category filter
