@@ -12,3 +12,4 @@
 - feat: add topic difficulty levels and category filter
 - docs: add architecture and agent flow documentation
 - chore: upgrade Python dependencies and pin versions
+- fix: improve scraper error handling for non-HTML responses
