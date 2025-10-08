@@ -16,3 +16,4 @@
 - feat: add custom topic modal for user-defined research topics
 - fix: judge agent triggers second narrower search on low scores
 - feat: stream per-agent progress events with labels to the UI
+- perf: cache Tavily results within a session to avoid duplicate calls
