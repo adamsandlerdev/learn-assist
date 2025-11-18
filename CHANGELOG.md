@@ -19,3 +19,4 @@
 - perf: cache Tavily results within a session to avoid duplicate calls
 - feat: add further reading links section to completed lessons
 - fix: prevent duplicate research requests during rapid navigation
+- feat: auto-generate table of contents from lesson headings
