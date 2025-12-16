@@ -21,3 +21,4 @@
 - fix: prevent duplicate research requests during rapid navigation
 - feat: auto-generate table of contents from lesson headings
 - refactor: extract SSE state machine into useResearch custom hook
+- feat: add inline source citations to lesson body
