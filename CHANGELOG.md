@@ -23,3 +23,4 @@
 - refactor: extract SSE state machine into useResearch custom hook
 - feat: add inline source citations to lesson body
 - fix: handle HuggingFace rate limits with exponential backoff
+- feat: add collapsible category sidebar to topic catalog
