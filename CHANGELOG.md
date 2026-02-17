@@ -25,3 +25,4 @@
 - fix: handle HuggingFace rate limits with exponential backoff
 - feat: add collapsible category sidebar to topic catalog
 - chore: upgrade Vite to v5 and update build config
+- fix: correct code block rendering in markdown lesson viewer
