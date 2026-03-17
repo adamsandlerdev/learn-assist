@@ -27,3 +27,4 @@
 - chore: upgrade Vite to v5 and update build config
 - fix: correct code block rendering in markdown lesson viewer
 - feat: add copy-to-clipboard button for lesson content
+- refactor: split pipeline into discrete stage modules
