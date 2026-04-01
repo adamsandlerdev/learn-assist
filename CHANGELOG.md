@@ -28,3 +28,4 @@
 - fix: correct code block rendering in markdown lesson viewer
 - feat: add copy-to-clipboard button for lesson content
 - refactor: split pipeline into discrete stage modules
+- fix: resolve race condition in concurrent SSE message handling
