@@ -30,3 +30,4 @@
 - refactor: split pipeline into discrete stage modules
 - fix: resolve race condition in concurrent SSE message handling
 - feat: add query refinement step to judge agent workflow
+- chore: update requirements.txt after security audit
