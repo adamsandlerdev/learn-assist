@@ -32,3 +32,4 @@
 - feat: add query refinement step to judge agent workflow
 - chore: update requirements.txt after security audit
 - docs: document agent prompts and scoring thresholds
+- feat: add deterministic mock Tavily results for offline dev
