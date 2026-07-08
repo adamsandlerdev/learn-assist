@@ -37,3 +37,4 @@
 - perf: memoize LessonViewer components to reduce re-renders
 - feat: add animated progress ring to lesson builder stage indicator
 - fix: add retry logic for scraper network timeouts
+- chore: cut develop branch for v1.4 cycle
