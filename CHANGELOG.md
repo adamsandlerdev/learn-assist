@@ -41,3 +41,4 @@
 - feat: add lesson bookmarking to develop
 - feat: add shareable lesson links on develop
 - fix: bookmarks persist across page refreshes
+- feat: add WebSocket fallback for environments blocking SSE
