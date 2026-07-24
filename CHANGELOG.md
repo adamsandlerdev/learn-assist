@@ -39,3 +39,4 @@
 - fix: add retry logic for scraper network timeouts
 - chore: cut develop branch for v1.4 cycle
 - feat: add lesson bookmarking to develop
+- feat: add shareable lesson links on develop
