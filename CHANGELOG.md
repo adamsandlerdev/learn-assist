@@ -38,3 +38,4 @@
 - feat: add animated progress ring to lesson builder stage indicator
 - fix: add retry logic for scraper network timeouts
 - feat: add keyboard navigation support to topic catalog
+- chore: add ESLint flat config and resolve all reported warnings
