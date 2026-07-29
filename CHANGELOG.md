@@ -43,3 +43,4 @@
 - fix: bookmarks persist across page refreshes
 - feat: add WebSocket fallback for environments blocking SSE
 - feat: compress streaming payload for large lessons
+- fix: correct byte boundary handling in streaming buffer
