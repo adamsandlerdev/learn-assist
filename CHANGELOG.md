@@ -42,3 +42,4 @@
 - feat: add shareable lesson links on develop
 - fix: bookmarks persist across page refreshes
 - chore: sync latest main fixes into develop
+- feat: redesign topic catalog with masonry card layout
