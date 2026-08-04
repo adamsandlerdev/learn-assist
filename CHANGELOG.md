@@ -39,3 +39,4 @@
 - fix: add retry logic for scraper network timeouts
 - feat: add keyboard navigation support to topic catalog
 - chore: add ESLint flat config and resolve all reported warnings
+- fix: align SSE event type names with backend schema
