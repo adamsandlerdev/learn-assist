@@ -44,3 +44,4 @@
 - docs: update README with Ollama and OpenAI-compatible setup guide
 - feat: add lesson history panel to sidebar for recent sessions
 - fix: judge retry now adds jitter to backoff interval
+- test: add unit tests for judge agent retry behaviour
