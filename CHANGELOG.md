@@ -40,3 +40,4 @@
 - feat: add keyboard navigation support to topic catalog
 - chore: add ESLint flat config and resolve all reported warnings
 - fix: align SSE event type names with backend schema
+- feat: add retry button when research pipeline fails
