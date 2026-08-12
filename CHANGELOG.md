@@ -44,3 +44,4 @@
 - chore: sync latest main fixes into develop
 - feat: redesign topic catalog with masonry card layout
 - feat: add topic preview panel that opens on hover
+- fix: lazy-load topic card images to reduce initial paint time
