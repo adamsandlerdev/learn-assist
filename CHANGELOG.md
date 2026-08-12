@@ -44,3 +44,4 @@
 - docs: update README with Ollama and OpenAI-compatible setup guide
 - feat: add lesson history panel to sidebar for recent sessions
 - fix: resolve memory leak in useResearch hook on rapid re-mount
+- refactor: split TopicCatalog into TopicCard and TopicGrid components
