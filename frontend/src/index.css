@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  body {
+    background-color: #12122a;
+    color: #E8ECF4;
+    font-family: "DM Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(139, 92, 246, 0.12), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 100%, rgba(34, 211, 238, 0.06), transparent);
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar { width: 5px; height: 5px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background-color: #2a2a5a;
+    border-radius: 9999px;
+  }
+}
+
+@layer components {
+  .topic-card {
+    @apply relative overflow-hidden rounded-2xl p-5 transition-all duration-200 cursor-pointer;
+    background-color: #1a1a3e;
+    border: 1px solid #2a2a5a;
+  }
+  .topic-card:hover {
+    @apply shadow-card-hover -translate-y-0.5;
+    border-color: rgba(139, 92, 246, 0.4);
+  }
+  .topic-card::before {
+    content: "";
+    @apply absolute inset-0 opacity-0 transition-opacity duration-200;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(34, 211, 238, 0.04));
+  }
+  .topic-card:hover::before { @apply opacity-100; }
+
+  .module-item {
+    @apply flex items-start gap-3 p-3 rounded-xl transition-all duration-200;
+  }
+  .module-active {
+    background-color: rgba(139, 92, 246, 0.1);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+  }
+  .module-done {
+    background-color: rgba(163, 230, 53, 0.05);
+    border: 1px solid rgba(163, 230, 53, 0.2);
+  }
+  .module-idle {
+    background-color: rgba(26, 26, 62, 0.5);
+    border: 1px solid transparent;
+    @apply opacity-50;
+  }
+
+  .note-card {
+    background-color: #1a1a3e;
+    border: 1px solid #2a2a5a;
+    @apply rounded-xl p-3 text-sm;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-semibold uppercase tracking-wide;
+  }
+}
+
+/* Lesson content prose */
+.lesson-prose h1 {
+  @apply font-display text-2xl sm:text-3xl font-bold text-fg mb-2 leading-tight;
+}
+.lesson-prose h2 {
+  @apply font-display text-lg font-semibold text-fg mt-8 mb-3 flex items-center gap-2;
+}
+.lesson-prose h2::before {
+  content: "";
+  @apply w-1 h-5 bg-accent-violet rounded-full flex-none;
+}
+.lesson-prose h3 {
+  @apply font-display text-base font-semibold mt-5 mb-2;
+  color: rgba(232, 236, 244, 0.9);
+}
+.lesson-prose p {
+  @apply text-[15px] leading-7 text-fg-muted mb-4;
+}
+.lesson-prose ul { @apply mb-4 space-y-2; }
+.lesson-prose ol { @apply mb-4 space-y-2 list-decimal list-inside; }
+.lesson-prose li {
+  @apply text-[15px] leading-7 text-fg-muted flex gap-2 items-start;
+}
+.lesson-prose ul li::before {
+  content: "";
+  @apply w-1.5 h-1.5 rounded-full bg-accent-cyan mt-2.5 flex-none;
+}
+.lesson-prose ol li::before { content: none; }
+.lesson-prose a {
+  @apply text-accent-cyan underline underline-offset-2 transition-colors;
+}
+.lesson-prose a:hover { color: rgba(34, 211, 238, 0.8); }
+.lesson-prose strong { @apply text-fg font-semibold; }
+.lesson-prose em { @apply italic; }
+.lesson-prose blockquote {
+  @apply border-l-2 pl-4 my-5 text-fg-muted italic;
+  border-color: rgba(139, 92, 246, 0.5);
+}
+.lesson-prose code {
+  @apply px-1.5 py-0.5 rounded text-sm text-accent-lime font-mono;
+  background-color: #1a1a3e;
+  border: 1px solid #2a2a5a;
+}
+.lesson-prose pre {
+  @apply p-4 rounded-xl mb-4 overflow-x-auto;
+  background-color: #1a1a3e;
+  border: 1px solid #2a2a5a;
+}
+.lesson-prose pre code {
+  @apply bg-transparent border-0 p-0 text-fg-muted;
+}
+.lesson-prose hr {
+  @apply my-6;
+  border-color: #2a2a5a;
+}
+
+@keyframes note-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.note-in { animation: note-in 0.35s ease-out forwards; }
